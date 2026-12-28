@@ -1,0 +1,17 @@
+# Offline binary bundles (never commit large installers)
+offline_bundle/
+*.zip
+*.msi
+*.exe
+
+# Private/public keys & host receipts (NEVER commit secrets or real host metadata)
+*.pem
+*.key
+*.ppk
+*.pub
+*ed25519*
+*id_rsa*
+*SSH-CARD*
+*RECEIPT*
+.env
+*.local.ps1
